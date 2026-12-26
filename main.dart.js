@@ -103046,7 +103046,7 @@ r.push(q.Jm(q.w,A.aE("Search dishes"),new A.aEh(q)))
 r.push(A.ae(p,18*c,p))
 r.push(A.f9(o,q.aow(a,c)))
 r.push(A.ae(p,n,p))
-return A.aSM(B.d0,A.b([new A.vj(new A.X(d,0,d,0),A.aW5(new A.atO(r,A.aJ([null,0],t.LO,t.S))),p),new A.iO(q.aor(a,c,d),p),new A.vj(new A.X(d,14*c,d,n),new A.iO(A.f9(o,q.aoC(a,c)),p),p),new A.vj(new A.X(d,0,d,20*c),A.f9(o,new A.cV(new A.aEi(q,new A.HX(m,n,n,1,l+124*c*s),c,a,l),p)),p)],k))},
+return A.aSM(B.d0,A.b([new A.vj(new A.X(d,0,d,0),A.aW5(new A.atO(r,A.aJ([null,0],t.LO,t.S))),p),new A.iO(q.aor(a,c,d),p),new A.vj(new A.X(d,14*c,d,n),new A.iO(A.f9(o,q.aoC(a,c)),p),p),new A.vj(new A.X(d,0,d,20*c),A.f9(o,new A.cV(new A.aEi(q,new A.HX(m,n,n,1,l+110*c*s),c,a,l),p)),p)],k))},
 aot(a,b,a0){var s,r,q,p=this,o=null,n="heroImage",m="heroTitle",l="heroSubtitle",k="hours",j=B.d.cA(b*0.46,150,260),i=A.ajj(a,"Hero"),h=A.aI(18*a0),g=p.rT(n,$.T().kV(0,n,"assets/jpg/kiosk_our_menu_header.jpg")),f=A.ix(A.j7(o,new A.aV(o,o,o,o,o,new A.e7(B.ck,B.hF,B.an,A.b([B.i.bW(0.72),B.i.bW(0.08)],t.c),o,o),B.v),B.bl),!0,o),e=16*a0,d=t.p,c=A.b([],d)
 if(B.c.ap($.T().aW(0,m)).length!==0)c.push(new A.aL(new A.X(0,0,0,6*a0),A.a_($.T().aW(0,m),o,o,o,A.a3().$1$textStyle(A.W(o,o,B.f,o,o,o,o,o,o,o,o,30*a0,o,o,B.ag,o,o,!0,o,o,o,o,o,o,o,o)).iC(1.08),o,o),o))
 if(B.c.ap($.T().aW(0,l)).length!==0)c.push(A.a_($.T().aEW(l,"Freshly prepared. Warmly served."),o,o,o,A.a3().$1$textStyle(A.W(o,o,B.f,o,o,o,o,o,o,o,o,13*a0,o,o,B.n,o,o,!0,o,o,o,o,o,o,o,o)),o,o))
@@ -103110,7 +103110,7 @@ if(c&&!p){r=34*a3
 q=$.T().aL(B.r)
 o=A.aI(h)
 s.push(A.aZ(e,A.bZ(B.iC,B.f,e,e,22*a3),B.m,e,e,new A.aV(q,e,e,o,e,e,B.v),e,r,e,e,e,e,e,r))}d.push(A.b4(s,B.p,B.l,B.q,0))
-d=A.b([A.by(A.b([i,A.bT(new A.aL(new A.X(h,g,h,h),A.by(d,B.R,B.l,B.q),e),1)],f),B.aO,B.l,B.q)],f)
+d=A.b([A.by(A.b([i,A.bT(new A.aL(new A.X(h,g,h,g),A.by(d,B.R,B.l,B.q),e),1)],f),B.aO,B.l,B.q)],f)
 if(p){s=A.Eq(1.5,1.5)
 d.push(A.q8(0,A.Pl(A.aZ(e,e,B.m,B.f.bW(0.2),e,e,e,e,e,e,e,e,e,e),s)))}s=b.guq()
 s.toString
